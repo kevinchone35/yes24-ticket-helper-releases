@@ -1,9 +1,9 @@
 {
-  "version": "1.3.4",
+  "version": "1.3.5",
   "minSupportedVersion": "1.3.0",
   "mandatory": false,
-  "notes": "到达付款步骤时收起助手面板，避免挡住演出信息。",
-  "crxUrl": "https://github.com/kevinchone35/yes24-ticket-helper-releases/releases/download/v1.3.4/yes24-ticket-helper.crx",
-  "zipUrl": "https://github.com/kevinchone35/yes24-ticket-helper-releases/releases/download/v1.3.4/yes24-ticket-helper.zip",
-  "publishedAt": "2026-12-14"
+  "notes": "未激活时可以生成申请码。",
+  "crxUrl": "https://github.com/kevinchone35/yes24-ticket-helper-releases/releases/download/v1.3.5/yes24-ticket-helper.crx",
+  "zipUrl": "https://github.com/kevinchone35/yes24-ticket-helper-releases/releases/download/v1.3.5/yes24-ticket-helper.zip",
+  "publishedAt": "2026-12-15"
 }
